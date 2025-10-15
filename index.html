@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AHMET Blog - Web Tasarımcı</title>
+
+    <meta name="description" content="Teknoloji ve yazılım dünyasından güncel haberler, makaleler ve ipuçları sunan interaktif bir web sitesi." 
+    />
+    <meta name="keywords" content="teknoloji, yazılım, web geliştirme, programlama, javascript, html, css, frontend" />
+    <meta name="author" content="Ahmet Sevinik" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1>Ahmet - <span id="text">Blog</span></h1>
+
+        <button class="side-bar">
+          <span class="bar1"></span>
+          <span class="bar2"></span>
+          <span class="bar3"></span>
+        </button>
+
+        <nav class="nav-bar">
+          <a href="#hero" class="active">Anasayfa</a>
+          <a href="#blog">Bloglarım</a>
+          <a href="#about">Hakkımda</a>
+          <a href="#contact">İletişim</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <section id="hero" class="hero">
+      <h2>Hoş Geldiniz!</h2>
+      <p>Yazılım ve Teknolojiyle Geleceği şekillendiriyoruz.</p>
+    </section>
+
+    <section id="blog" class="blog">
+      <h1>Bloglarım</h1>
+
+      <div class="search-bar">
+        <input type="search" id="searchInput" class="search-input" placeholder="Blog yazılarımda ara..." />
+      </div>
+
+      <div class="bloglarım" id="bloglarım">
+        <div class="blog-card">
+          <img src="https://pusulaplus.com/pls-upload/2021/08/ozel-yazilim-1.jpg" alt="blog-1" />
+          <div class="blog-content">
+            <h3>Yenilikçi Yazılım</h3>
+            <p>
+              İş süreçlerinizi hızlandıran ve modern yazılım çözümleri sunuyoruz.
+            </p>
+            <a>Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <img src="https://mbrteknoloji.com.tr/wp-content/uploads/2023/10/it-danismanlik.jpg" alt="blog-2" />
+          <div class="blog-content">
+            <h3>Teknoloji Danışmanlığı</h3>
+            <p>
+              Doğru teknolojiyi seçmenize yardımcı olacak işletmenizi geleceğe taşıyoruz.
+            </p>
+            <a>Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <img src="https://cdn.hbrturkiye.com/r/1000x0/var/uploads/content/1671696613-dijital-donusum-ve-surdurulebilirlik-jpg.jpg" 
+            alt="blog-3" />
+          <div class="blog-content">
+            <h3>Dijital Dönüşüm</h3>
+            <p>
+              Eski sistemlerinizi dijital ve verimli çözümlerle dönüştürüyoruz.
+            </p>
+            <a>Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h1>Hakkımda</h1>
+      <p>
+        Yazılım ve Teknoloji, dijital dünyanın temelini oluşturan iki ana kavramdır. Yazılım, Bilgisayar sistemlerinin,
+        Mobil cihazların ve diğer Elektronik araçların çalışmasını sağlayan, İnsan tarafından yazılmış komutlar bütünüdür.
+        Teknoloji ise, bu yazılımların yanı sıra Donanım, İletişim sistemleri, Yapay zekâ, Veri bilimi, İnternet ve 
+        Otomasyon gibi alanları kapsayan, insan yaşamını kolaylaştırmak için geliştirilen tüm bilimsel ve Teknik yenilikleri
+        ifade eder.
+      </p>
+
+      <p>
+        Yazılım sayesinde Bilgisayarlar, Telefonlar, Akıllı ev sistemleri, Otomobiller ve Endüstriyel makineler belirli
+        görevleri yerine getirebilir. Teknoloji ise bu yazılımları destekleyerek, Daha hızlı, Verimli ve Akıllı sistemlerin
+        ortaya çıkmasını sağlar. Günümüzde yazılım ve Teknoloji, Sağlık, Eğitim, Finans, Ulaşım, Üretim, Eğlence gibi tüm
+        sektörlerde etkin rol oynamaktadır.
+      </p>
+
+      <p>
+        Kısacası yazılım, teknolojinin işleyen beyni; Teknoloji ise yazılımın Gelişimini mümkün kılan altyapı ve Uygulama alanıdır.
+        Bu iki alan birlikte ilerleyerek Dünyayı daha bağlantılı, Verimli ve Yenilikçi bir hale getirmektedir.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h1>İletişim</h1>
+      <form class="form">
+        <div class="form-content">
+          <div class="form-box">
+            <label for="name">İsim</label>
+            <input type="text" id="name" placeholder="İsminizi girin..." />
+          </div>
+
+          <div class="form-box">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Email girin..." />
+          </div>
+        </div>
+        
+        <textarea rows="5" cols="30" class="textarea" placeholder="Mesajını gir..."></textarea>
+
+        <button type="submit" class="send">Gönder</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <h1>Ahmet - <span id="text">Blog</span></h1>
+        <p>&copy; 2025 Tüm hakları sakldır.</p>
+      </div>
+    </footer>
+  </body>
+</html>
